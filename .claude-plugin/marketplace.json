@@ -1,0 +1,13 @@
+{
+  "name": "wearenocode-mods",
+  "owner": { "name": "Christian Peverelli, WeAreNoCode" },
+  "plugins": [
+    { "name": "brain-dump", "source": "./brain-dump" },
+    { "name": "team-tracker", "source": "./team-tracker" },
+    { "name": "usage-meter", "source": "./usage-meter" },
+    { "name": "effort-picker", "source": "./effort-picker" },
+    { "name": "replay-theater", "source": "./replay-theater" },
+    { "name": "handoff", "source": "./handoff" },
+    { "name": "reflect", "source": "./reflect" }
+  ]
+}

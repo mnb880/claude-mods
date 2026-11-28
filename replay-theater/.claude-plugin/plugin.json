@@ -1,0 +1,9 @@
+{
+  "name": "replay-theater",
+  "version": "0.1.0",
+  "description": "After Claude changes your files, a Replay button walks you through every change, track-changes style",
+  "author": {
+    "name": "WeAreNoCode"
+  },
+  "types": "./types/index.d.ts"
+}
